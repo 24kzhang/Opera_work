@@ -1,0 +1,165 @@
+{
+  "collection_name": "opera_kg2_multimodal_v1",
+  "row_count": 11672,
+  "vector_dimension": 2048,
+  "vector_dtype": "float32",
+  "rows_by_kind": {
+    "head": 2918,
+    "joint": 2918,
+    "main": 2918,
+    "clothing": 2918
+  },
+  "schema": {
+    "collection_name": "opera_kg2_multimodal_v1",
+    "auto_id": false,
+    "num_shards": 1,
+    "description": "",
+    "fields": [
+      {
+        "field_id": 100,
+        "name": "id",
+        "description": "",
+        "type": 21,
+        "params": {
+          "max_length": 64
+        },
+        "is_primary": true
+      },
+      {
+        "field_id": 101,
+        "name": "image_id",
+        "description": "",
+        "type": 21,
+        "params": {
+          "max_length": 64
+        }
+      },
+      {
+        "field_id": 102,
+        "name": "kind",
+        "description": "",
+        "type": 21,
+        "params": {
+          "max_length": 24
+        }
+      },
+      {
+        "field_id": 103,
+        "name": "image_path",
+        "description": "",
+        "type": 21,
+        "params": {
+          "max_length": 2048
+        }
+      },
+      {
+        "field_id": 104,
+        "name": "json_path",
+        "description": "",
+        "type": 21,
+        "params": {
+          "max_length": 2048
+        }
+      },
+      {
+        "field_id": 105,
+        "name": "role",
+        "description": "",
+        "type": 21,
+        "params": {
+          "max_length": 256
+        }
+      },
+      {
+        "field_id": 106,
+        "name": "opera",
+        "description": "",
+        "type": 21,
+        "params": {
+          "max_length": 256
+        }
+      },
+      {
+        "field_id": 107,
+        "name": "role_id",
+        "description": "",
+        "type": 21,
+        "params": {
+          "max_length": 64
+        }
+      },
+      {
+        "field_id": 108,
+        "name": "appearance_id",
+        "description": "",
+        "type": 21,
+        "params": {
+          "max_length": 64
+        }
+      },
+      {
+        "field_id": 109,
+        "name": "signature",
+        "description": "",
+        "type": 21,
+        "params": {
+          "max_length": 128
+        }
+      },
+      {
+        "field_id": 110,
+        "name": "model",
+        "description": "",
+        "type": 21,
+        "params": {
+          "max_length": 128
+        }
+      },
+      {
+        "field_id": 111,
+        "name": "version",
+        "description": "",
+        "type": 21,
+        "params": {
+          "max_length": 64
+        }
+      },
+      {
+        "field_id": 112,
+        "name": "vector",
+        "description": "",
+        "type": 101,
+        "params": {
+          "dim": 2048
+        }
+      }
+    ],
+    "functions": [],
+    "aliases": [],
+    "collection_id": 468531854808974517,
+    "consistency_level": 0,
+    "consistency_level_name": "Strong",
+    "properties": {
+      "timezone": "UTC"
+    },
+    "num_partitions": 1,
+    "enable_dynamic_field": false,
+    "enable_namespace": false,
+    "created_timestamp": 468531865050677265,
+    "update_timestamp": 468531865050677265
+  },
+  "indexes": [
+    {
+      "M": "32",
+      "efConstruction": "200",
+      "metric_type": "COSINE",
+      "index_type": "HNSW",
+      "field_name": "vector",
+      "index_name": "vector_hnsw",
+      "total_rows": 11672,
+      "indexed_rows": 11672,
+      "pending_index_rows": 0,
+      "state": "Finished"
+    }
+  ]
+}

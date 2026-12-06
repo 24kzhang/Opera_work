@@ -1,0 +1,14 @@
+{
+  "finished_at": "2026-10-19T12:19:21.723936",
+  "source": "/home/zhangyousheng/workspace/opera/qinqiang/角色去重精选_去水印_desc",
+  "dataset_root": "/home/zhangyousheng/workspace/opera/kg2/data/dataset",
+  "jingju_root": "/home/zhangyousheng/workspace/opera/kg2/data/dataset/jingju_desc",
+  "qinqiang_root": "/home/zhangyousheng/workspace/opera/kg2/data/dataset/qinqiang_desc",
+  "moved_jingju_folders": 110,
+  "jingju_changed_json": 1318,
+  "qinqiang_changed_json": 1600,
+  "jingju_json": 1318,
+  "qinqiang_json": 1600,
+  "jingju_link": "/home/zhangyousheng/workspace/opera/kg2/jingju_desc",
+  "qinqiang_link": "/home/zhangyousheng/workspace/opera/kg2/qinqiang_desc"
+}
